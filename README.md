@@ -1,27 +1,62 @@
-# App Template
+# 🤖 Ada Discord Bot
 
-Full-stack React application template with TypeScript, Vite, Hono, and Prisma ORM.
+**An automated Discord welcome bot admin panel built for the Adaptive Discord server**
+
+![Status](https://img.shields.io/badge/status-ready-brightgreen)
+![Theme](https://img.shields.io/badge/theme-dark-purple)
+
+---
+
+## ✨ What This App Does
+
+Ada automatically welcomes new members when they join your Discord server. This admin panel lets you:
+
+- ✅ **Monitor bot status** in real-time (online/offline)
+- 📊 **View statistics** - members welcomed today, this week, this month
+- 💬 **Customize welcome messages** with your own text
+- ⚙️ **Configure bot settings** - channel, auto-enable, test messages
+- 🔐 **Secure token storage** - encrypted bot credentials
+- 📝 **Track history** - see last 10 welcome messages with timestamps
+
+---
+
+## 🚀 Quick Links
+
+- **App URL**: https://ada-discord-bot-info909429148.ac1.dev
+- **Setup Guide**: [SETUP.md](./SETUP.md) - Complete walkthrough for setting up Discord bot
+- **App Structure**: [APP_STRUCTURE.md](./APP_STRUCTURE.md) - Technical documentation
+
+---
+
+## 🎨 Design
+
+- **Dark theme** (#0a0a0a background) - easy on the eyes
+- **Purple accents** (#7c3aed) - matches your brand
+- **Clean dashboard** - professional admin panel aesthetic
+- **Responsive** - works on mobile and desktop
+- **Real-time updates** - stats refresh automatically
+
+---
 
 ## Tech Stack
 
 **Frontend:**
-
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS 4
-- TanStack Query
+- React 19 + TypeScript
+- TailwindCSS 4 (dark theme)
 - shadcn/ui components
-- [typed-rpc](https://github.com/fgnass/typed-rpc) client
-- Client-side Adaptive AI SDK
+- TanStack Query (data fetching)
 
 **Backend:**
-
 - Hono web framework
-- typed-rpc for type-safe API
-- Prisma ORM
-- SQLite database (via better-sqlite3)
-- Server-side Adaptive AI SDK
+- Prisma ORM + SQLite
+- discord.js (Discord bot library)
+- AES-256-CBC encryption (token security)
+
+**Discord Bot:**
+- Automated welcome messages
+- Real-time member join detection
+- Singleton bot pattern (one instance)
+- Encrypted credential storage
 
 ## Installation
 

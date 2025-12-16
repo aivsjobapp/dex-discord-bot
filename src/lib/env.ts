@@ -13,6 +13,7 @@ const serverSchema = z.object({
   PORT: z.string(),
   DB_FILE_NAME: z.string(),
   GUEST_SERVICES_URL: z.url(),
+  DISCORD_ENCRYPTION_KEY: z.string().optional(),
 });
 
 const schema = serverSchema.extend(publicSchema.shape);

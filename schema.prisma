@@ -18,3 +18,22 @@ model User {
 
   // Additional columns can be added here
 }
+
+model BotConfig {
+  id              String   @id @default("default")
+  botToken        String?  // Encrypted Discord bot token
+  serverId        String?  // Discord server/guild ID
+  channelId       String?  // Channel ID to send welcome messages
+  messageTemplate String   @default("Welcome @{username}! 👋 We're glad you're here at Adaptive. Check out #rules to get started!")
+  enabled         Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model WelcomeLog {
+  id        String   @id @default(cuid())
+  username  String   // Discord username
+  userId    String   // Discord user ID
+  channelId String   // Channel where message was sent
+  timestamp DateTime @default(now())
+}
